@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>UNEB Candidate Help Desk</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="helpdesk.html">Help Desk</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Candidate and Parent Help Desk</h2>
+
+    <p>
+        Complete the form below to submit your enquiry.
+    </p>
+
+    <form action="#" method="post">
+
+        <div class="form-group">
+            <label for="fullname">Full Name:</label>
+
+            <input type="text"
+                   id="fullname"
+                   name="fullname"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Telephone Number:</label>
+
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   pattern="[0-9+ ]{9,15}"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="index">UACE Index Number:</label>
+
+        
+            <input type="text"
+                   id="index"
+                   name="index"
+                   pattern="[0-9]{3}/[0-9]{5}/[0-9]{3}"
+                   placeholder="123/12345/001"
+                   title="Enter three digits, slash, five digits, slash, three digits."
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="district">District:</label>
+
+            <select id="district" name="district" required>
+
+                <option value="">Select District</option>
+                <option value="Kampala">Kampala</option>
+                <option value="Gulu">Gulu</option>
+                <option value="Wakiso">Wakiso</option>
+                <option value="Mbarara">Mbarara</option>
+                <option value="Jinja">Jinja</option>
+                <option value="Lira">Lira</option>
+
+            </select>
+        </div>
+
+        <fieldset>
+            <legend>Type of Person</legend>
+
+            <label>
+                <input type="radio"
+                       name="person"
+                       value="Candidate"
+                       required>
+                Candidate
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="person"
+                       value="Parent">
+                Parent
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="person"
+                       value="School">
+                School
+            </label>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Topic of Enquiry</legend>
+
+            <label>
+                <input type="checkbox"
+                       name="topic[]"
+                       value="Timetable">
+                Examination Timetable
+            </label>
+
+            <label>
+                <input type="checkbox"
+                       name="topic[]"
+                       value="Examination Rules">
+                Examination Rules
+            </label>
+
+            <label>
+                <input type="checkbox"
+                       name="topic[]"
+                       value="Malpractice">
+                Examination Malpractice
+            </label>
+
+            <label>
+                <input type="checkbox"
+                       name="topic[]"
+                       value="Results">
+                Examination Results
+            </label>
+
+            <label>
+                <input type="checkbox"
+                       name="topic[]"
+                       value="Other">
+                Other Enquiries
+            </label>
+
+        </fieldset>
+
+        <div class="form-group">
+            <label for="message">Your Message:</label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="6"
+                      required></textarea>
+        </div>
+
+        <button type="submit">Submit Enquiry</button>
+
+    </form>
+
+    <br>
+
+    <button type="button"
+            onclick="window.open(
+            'https://uneb.ac.ug',
+            '_blank',
+            'noopener,noreferrer'
+            )">
+        UNEB SITE
+    </button>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 UNEB UACE Candidate Support Portal.</p>
+</footer>
+
+</body>
+</html>
